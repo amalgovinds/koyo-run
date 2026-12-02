@@ -242,7 +242,7 @@ async function copyPhrase(phrase: PhraseItem): Promise<void> {
             <div
               class="inline-flex items-center gap-2 font-mono text-xs font-bold tracking-widest text-washi-momiji uppercase"
             >
-              <span>言の葉のしおり · AUTUMN FIELD PHRASEBOOK</span>
+              <span>言の葉のしおり · AUTUMN RUN PHRASEBOOK</span>
             </div>
             <h2
               class="mt-1 font-serif text-3xl font-extrabold tracking-tight text-washi-ink sm:text-4xl"

@@ -148,7 +148,7 @@ const weatherAlerts = computed(() => {
       v-if="weatherAlerts.length > 0"
       class="rounded-xl border-2 border-washi-momiji bg-washi-momiji/10 p-4 text-xs text-washi-ink"
     >
-      <div class="font-mono font-bold text-washi-momiji uppercase">⚠️ Active Field Advisories</div>
+      <div class="font-mono font-bold text-washi-momiji uppercase">⚠️ Active Run Advisories</div>
       <ul class="mt-1 space-y-1">
         <li v-for="(al, i) in weatherAlerts" :key="i">• {{ al }}</li>
       </ul>
@@ -271,7 +271,7 @@ const weatherAlerts = computed(() => {
         class="flex flex-wrap items-center justify-between gap-2 border-b border-washi-border pb-3"
       >
         <h3 class="font-serif text-xl font-bold text-washi-ink">
-          Minute-by-Minute Field Schedule ({{ currentDay.checkpoints.length }} Stops)
+          Minute-by-Minute Run Schedule ({{ currentDay.checkpoints.length }} Stops)
         </h3>
         <span class="font-mono text-xs text-washi-umber">
           {{

@@ -63,7 +63,7 @@ function downloadJson(): void {
 }
 
 function downloadMarkdown(): void {
-  let md = '# Japan Autumn (Koyo) Field Journal (Nov 16 – Dec 1, 2026)\n\n'
+  let md = '# Japan Autumn (Koyo) Run Journal (Nov 16 – Dec 1, 2026)\n\n'
   for (const e of entries.value) {
     md += `## ${e.dayLabel} (${e.dateStr}) — ${e.placeHeading}\n`
     md += `- **Highlight:** ${e.highlight} | **Weather:** ${e.moodWeather} | **Steps:** ${e.steps}\n\n`
@@ -97,7 +97,7 @@ async function resetToRepo(): Promise<void> {
           >
         </div>
         <h2 class="mt-1 font-serif text-2xl font-extrabold text-washi-ink sm:text-4xl">
-          Daily Field Journal
+          Daily Run Journal
         </h2>
         <p class="mt-1 text-xs text-washi-umber sm:text-sm">
           Headed by <strong>Day &amp; Place</strong>. Starts from <code>public/journal.json</code>;
@@ -189,7 +189,7 @@ async function resetToRepo(): Promise<void> {
         >
           <div>
             <div class="font-mono text-xs font-bold tracking-widest text-washi-momiji uppercase">
-              {{ activeEntry.dateStr }} · Field dispatch
+              {{ activeEntry.dateStr }} · Run dispatch
             </div>
             <h3 class="mt-1 font-serif text-xl font-extrabold text-washi-ink sm:text-3xl">
               {{ activeEntry.dayLabel }} — {{ activeEntry.placeHeading }}

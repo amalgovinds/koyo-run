@@ -70,7 +70,7 @@ const routeList = navTabs.map((t) => `#/${t.id}`).join(' · ')
     >
       <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-2 sm:flex-row">
         <span class="font-serif font-bold text-washi-ink">
-          紅葉狩り KOYO 2026 · Japan Autumn Field Companion
+          紅葉狩り KOYO 2026 · Japan Autumn Run Companion
         </span>
         <a
           href="https://github.com/amalgovinds/koyo-run"

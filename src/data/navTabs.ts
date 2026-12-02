@@ -44,5 +44,5 @@ export const navTabs: NavTab[] = [
     icon: 'ph-fill ph-translate',
     badge: '会話',
   },
-  { id: 'journal', label: 'Field Journal', icon: 'ph-fill ph-book-open-text', badge: '' },
+  { id: 'journal', label: 'Run Journal', icon: 'ph-fill ph-book-open-text', badge: '' },
 ]
